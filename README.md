@@ -1,5 +1,9 @@
 # Fastest Python 3.13 Maze Shortest-Path Solver — entrega local
 
+[![make.fun](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
+[![Rank](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/dabax2002/maze-solver/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
+[![Reward](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/dabax2002/maze-solver/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
+
 Bounty: [Fastest Python 3.13 Maze Shortest-Path Solver](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
 (autor: Trần Mạnh Tân / @isaccmata54). Premio $2,01 (3 puestos: $1,01 / $0,60 / $0,40).
 Cierre: **2026-12-21T14:00:00Z** = 21-dic 11:00 HSP (Chile, UTC-3). 64 laberintos en 10
